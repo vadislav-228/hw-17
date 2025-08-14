@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>WebStudio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Playfair+Display&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+      line-height: 1.5;
+      background-color: #fff;
+    }
+
+    .blue {
+      font-family: "Playfair Display", serif;
+      color: #2196f3;
+    }
+
+   
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      border-bottom: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    nav a:hover {
+      color: #2196f3;
+    }
+
+    .contacts {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .contacts a {
+      color: #2196f3;
+      text-decoration: none;
+    }
+
+    
+    .dark-section {
+      background-color: #2e2f42;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .btn {
+      background-color: #2196f3;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    
+    .text-block {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      padding: 40px 20px;
+    }
+
+    .item {
+      flex: 1 1 200px;
+      max-width: 250px;
+    }
+
+    .item h3 {
+      margin-bottom: 10px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    .item p {
+      font-size: 14px;
+      color: #333;
+    }
+
+    
+    .image-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px 20px;
+    }
+
+    .image-row img {
+      width: 150px;
+      height: auto;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    
+    .team-title {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    
+    footer {
+      background: linear-gradient(to right, #2e2f42, #3b3f58);
+      color: white;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    footer h1 {
+      font-size: 24px;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <header>
+    <div class="logo"><span class="blue">Web</span>Studio</div>
+    <nav>
+      <ul>
+        <li><a href="#" class="blue">Студія</a></li>
+        <li><a href="#">Портфоліо</a></li>
+        <li><a href="#">Контакти</a></li>
+      </ul>
+    </nav>
+    <div class="contacts">
+      <a href="mailto:info@devstudio.com">info@devstudio.com</a>
+      <span>+38 096 111 11 11</span>
+    </div>
+  </header>
+
+  
+  <section class="dark-section">
+    <h2>ЕФЕКТИВНІ РІШЕННЯ ДЛЯ <br>ВАШОГО БІЗНЕСУ</h2>
+    <button class="btn">Замовити послугу</button>
+  </section>
+
+  
+  <div class="text-block">
+    <div class="item">
+      <h3>УВАГА ДО ДЕТАЛЕЙ</h3>
+      <p>Ідейні міркування, і навіть початок повсякденної роботи з формування позиції.</p>
+    </div>
+    <div class="item">
+      <h3>ПУНКТУАЛЬНІСТЬ</h3>
+      <p>Завдання організації, особливо рамки і місце навчання кадрів тягне у себе.</p>
+      </div>
+    <div class="item">
+      <h3>ПЛАНУВАННЯ</h3>
+      <p>Так само консультація з широким активом значною мірою зумовлює.</p>
+    </div>
+    <div class="item">
+      <h3>СУЧАСНІ ТЕХНОЛОГІЇ</h3>
+      <p>Значимість цих проблем настільки очевидна, що реалізація планових завдань.</p>
+    </div>
+  </div>
+
+  
+  <div class="image-row">
+    <img src="./images/men1.webp" alt="icon">
+    <img src="./images/men2.webp" alt="icon">
+    <img src="./images/men3.webp" alt="icon">
+  </div>
+
+  
+  <h2 class="team-title">Наша команда</h2>
+
+  
+  <div class="image-row">
+    <img src="./images/man1.webp" alt="meneger">
+    <img src="./images/man2.webp" alt="meneger">
+    <img src="./images/man3.webp" alt="meneger">
+    <img src="./images/man4.webp" alt="meneger">
+  </div>
+
+  
+  <footer>
+    <h1><span class="blue">Web</span>Studio</h1>
+    <p>м. Київ, пр-т Лесі Українки, 26</p>
+    <p>info@devstudio.com</p>
+    <p>+38 096 111 11 11</p>
+  </footer>
+
+</body>
+</html>
